@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyComponent</title>
+    <meta name="descryption" content="Página mycomponent">
+    <meta name="keywords" content="mycomponent pagina">
+    <link rel="stylesheet" href="estilo.css">
+      <link rel="stylesheet" href="mobile.css">
+      <link rel="stylesheet" href="tablet.css">
+      <link rel="stylesheet" href="desktop.css">
+       <link rel="stylesheet" href="normalize.css">
+</head>
+<body>
+   <header>
+        <nav>
+            <img src="/imagens/perfil.png" alt="">
+          <div class="menu-mobile">  <input type="checkbox" id="check">
+            <label for="check"><span  class="caixa"></span></label>
+               <ul>
+                <li><a href="index.html"><svg class="icon"><use xlink:href="/icones/symbol-defs.svg#icon-home"></use></svg><span class="nome">Home</span></a></li>
+                <li><a href="tipografia.html"><svg class="icon"><use xlink:href="/icones/symbol-defs.svg#icon-pencil"></use></svg><span class="nome">Tipografia</span></a></li>
+                <li><a href="cards.html"><svg class="icon"><use xlink:href="/icones/symbol-defs.svg#icon-price-tags"></use></svg><span class="nome">Cards</span></a></li>
+                <li><a href="listas.html"><svg class="icon"><use xlink:href="/icones/symbol-defs.svg#icon-list"></use></svg><span class="nome">Listas</span></a></li>
+                <li><a href="formulario.html"><svg class="icon"><use xlink:href="/icones/symbol-defs.svg#icon-clipboard"></use></svg><span class="nome">Formulário</span></a></li>
+                <li><a href="botoes.html"><svg class="icon"><use xlink:href="/icones/symbol-defs.svg#icon-new-tab"></use></svg><span class="nome">Botões</span></a></li>
+                <li><a href="tabelas.html"><svg class="icon"><use xlink:href="/icones/symbol-defs.svg#icon-newspaper"></use></svg><span class="nome">Tabelas</span></a></li>
+            </ul>
+            </div>
+         
+        </nav>
+    </header>
+    <main>
+        <h1 class="main-title">My Component</h1>
+        <section>
+            <h2 class="subtitle">Entre em contato</h2>
+            <section class="formulario formulario1">
+
+     <form action="" method="get">
+<div  class="nome-email">
+   
+    <label for="nome">Nome:<input type="text" id="nome" name="nome" placeholder="Digite seu nome" required autofocus minlength="5"></label>
+    <label for="email">Email:<input type="email" id="email" placeholder="email.example@hotmail.com" required></label>
+</div>
+<label for="mensagem">Digite sua mensagem</label>
+ <textarea name="mensagem" id="mensagem" cols="25" rows="5" required placeholder="digite uma mensagem mínimo 100 caracteres" minlength="100" maxlength="500"></textarea>
+
+
+
+ <button type="submit">Enviar</button>
+
+</form>
+
+<address>
+    <p><span class="span-adress">Endereço</span> 1234 Somewhere Rd. Nashville,TN 00000 United States</p>
+    <p><span class="span-adress">Telefone</span> 000-000-000</p>
+    <p><span class="span-adress">Email</span> email@server.com</p>
+</address>
+            </section>
+        </section>
+        <section class="formulario formulario2">
+        <h2 class="subtitle">Quiz</h2>
+            <form action="" method="get">
+            <label for="linguagens">Qual sua linguagem favorita?  </label>
+                <select name="linguagens-programacao" id="linguagens" class="select" required>
+                    <option value="">Selecione</option>
+                    <optgroup name="frontend"><legend>Frontend</legend>
+                    <option value="html,css">HTML,CSS</option>
+                    <option value="javascript">Javascript</option>
+                    <option value="typescript">Typescript</option>
+                    <option value="react">React</option>
+                    </optgroup>
+                    <optgroup name="backend"><legend>Backend</legend>
+                    <option value="python">Python</option>
+                    <option value="C++">C++</option>
+                    <option value="C#">C#</option>
+                    <option value="Java">Java</option>
+                    </optgroup>
+                </select>
+          
+            <div class="select-button">
+                <button type="reset">Limpar</button>
+                <button type="submit">Enviar</button>
+            </div>
+</form>
+        </section>
+    </main>
+     </body>
+    </html>

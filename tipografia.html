@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyComponent</title>
+    <meta name="descryption" content="Página mycomponent">
+    <meta name="keywords" content="mycomponent pagina">
+    <link rel="stylesheet" href="estilo.css">
+      <link rel="stylesheet" href="mobile.css">
+      <link rel="stylesheet" href="tablet.css">
+      <link rel="stylesheet" href="desktop.css">
+       <link rel="stylesheet" href="normalize.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <img src="/imagens/perfil.png" alt="">
+          <div class="menu-mobile">  <input type="checkbox" id="check">
+            <label for="check"><span  class="caixa"></span></label>
+               <ul>
+                <li><a href="index.html"><svg class="icon"><use xlink:href="/icones/symbol-defs.svg#icon-home"></use></svg><span class="nome">Home</span></a></li>
+                <li><a href="tipografia.html"><svg class="icon"><use xlink:href="/icones/symbol-defs.svg#icon-pencil"></use></svg><span class="nome">Tipografia</span></a></li>
+                <li><a href="cards.html"><svg class="icon"><use xlink:href="/icones/symbol-defs.svg#icon-price-tags"></use></svg><span class="nome">Cards</span></a></li>
+                <li><a href="listas.html"><svg class="icon"><use xlink:href="/icones/symbol-defs.svg#icon-list"></use></svg><span class="nome">Listas</span></a></li>
+                <li><a href="formulario.html"><svg class="icon"><use xlink:href="/icones/symbol-defs.svg#icon-clipboard"></use></svg><span class="nome">Formulário</span></a></li>
+                <li><a href="botoes.html"><svg class="icon"><use xlink:href="/icones/symbol-defs.svg#icon-new-tab"></use></svg><span class="nome">Botões</span></a></li>
+                <li><a href="tabelas.html"><svg class="icon"><use xlink:href="/icones/symbol-defs.svg#icon-newspaper"></use></svg><span class="nome">Tabelas</span></a></li>
+            </ul>
+            </div>
+         
+        </nav>
+    </header>
+    <main>
+        <h1 class="main-title">My Component</h1>
+        <article class="highlight">
+            <h2 class="subtitle">Tipografia</h2>
+            <p>A Tipografia transmite nossas definições de tamanhos e espaçamento e deve ser utilizada respeitando a hierarquia dos elementos na interface</p>
+        </article>
+        <section>
+            <h2 class="subtitle">Elementos</h2>
+             <section>
+            <h3 class="subtitle">Textos</h3>
+           <p>esse texto esta escrito em <b>negrito</b> e esse texto é um <strong>texto forte</strong></p>
+           <p>Esse texto está em <i>itálico</i> e este está com <em>ênfase.</em></p>
+           <p>Isto é um texto escrito de forma <u class="errada">errada</u> e isso é um <a href="">link</a></p>
+
+            </section>
+            <section>
+                <h3 class="subtitle">Sobreescrito e subscrito</h3>
+                <p>3&sup2; é igual a 9</p>
+                <p>a fórmula da água é H<sub>2</sub>O</p>
+            </section>
+            <section>
+                <h3 class="subtitle">Abreviações</h3>
+                <p>Para criar páginas na web precisamos aprender sobre <dfn id="html"><abbr title="Hipertext Markup Language">HTML</abbr></dfn></p>
+                <p>Para criar páginas na web precisamos aprender sobre <a href=""><dfn id="html"><abbr title="Hipertext Markup Language">HTML</abbr></dfn></a></p>
+                <p>O <a href=""><i><dfn id="html"><abbr title="Hipertext Markup Language">HTML</abbr></dfn></i></a> é a principal linguagem da web onde podemos incluir nosso conteúdo de forma semântica</p>
+            </section>
+            <section>
+                <h3 class="subtitle">Citações</h3>
+                <p>O ruim não é ter trabalho.O ruim é ter de trabalhar</p>
+              <cite>  Seu Madruga</cite>
+             <blockquote> <p>O Elemento HTML <code>&lt;blockquote&gt;</code>(ou Elemento HTML de citação de bloco) indica que o texto incluído é uma longa citação. <cite>MDN</cite></blockquote></p>
+               <p>Segundo o Seu Madruga <q>A vingança nunca é plena,mata a alma e envenena.</q></p>
+             <blockquote cite="www.firefox.com"><p> De acordo com o site da Mozilla,<q>Firefox foi lançado em 2004 e se tornou um grande sucesso.</q></p></blockquote> 
+             <p>O filme <cite>Escola do Rock</cite> contém várias músicas antigas.</p>
+            </section>
+            <section>
+                <h3 class="subtitle">Coisas de computador</h3>
+                <p>A propriedade <code>background</code> do CSS serve para colocar uma imagem de fundo</p>
+                <pre>
+         Este é um texto
+         pré-formatado.
+
+                 <code>  article{
+              padding-top:1px;
+              padding-bottom:1px;
+               }
+                     </code>
+                </pre>
+                <p>Após executar o método <code>push()</code> obtive o retorno <samp lang="en-US">undefined has not a push() function</samp></p>
+                <p>Pressione a tecla <kbd>CTRL + C</kbd> para copiar</p>
+            </section>
+        </section>
+    </main>
+    
+    </html>
+    </body>

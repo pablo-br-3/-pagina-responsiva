@@ -1,0 +1,331 @@
+body{
+    .section-botoes{
+        display: flex;
+        flex-direction: column;
+        
+    }
+    .botoes{
+        
+
+        display: flex;
+      
+    }
+  thead :nth-child(3){
+        text-align: right;
+    }
+    tr :nth-child(3){
+        text-align: right;
+    }
+    .tabela{
+        border-collapse: collapse;
+      
+    }
+    .tabela1 tr{
+        border-bottom: 1px solid var(--cor-primaria);
+    }
+    .tabela3 tr{
+        border-bottom: 1px solid var(--cor-primaria);
+    }
+     .tabela3 tr :nth-child(2){
+        border-left: 1px solid var(--cor-primaria);
+          border-right: 1px solid var(--cor-primaria);
+     }
+    .tabela td{
+          padding: 0.4em;
+    }
+    .tabela2  tbody tr:nth-of-type(odd){
+       
+background-color: var(--cor-primaria);
+    }
+    .tabela4  tbody tr:nth-of-type(odd){
+       
+background-color: var(--cor-primaria);
+    }
+      .tabela4 tr :nth-child(2){
+        border-left: 1px solid var(--cor-primaria);
+          border-right: 1px solid var(--cor-primaria);
+     }
+    .buttons1 button{
+padding: 0.3em;
+    }
+    .botoes1{
+        gap:1.7em;
+    }
+    .buttons2 button{
+padding: 0.3em;
+width:100%;
+margin-bottom: 0.2em;
+    }
+    .buttons2{
+       
+       width: 10em;
+    }
+     .buttonsy1 button{
+        background-color: var(--cor-primaria);
+        color: white;
+     }
+     .buttonsy2 button{
+      border-color: transparent;
+        outline: 1px solid black;
+       background-color: var(--cor-secundaria);
+        color: white;
+      
+     }
+     
+    .buttonsx1 button {
+background-color: var(--cor-primaria);
+color: white;
+    }
+    .buttonsx2 button {
+        background-color: var(--cor-secundaria);
+        color: white;
+    }
+    .buttons1 :nth-child(2){
+        padding: 0.7em;
+    }
+    .buttons2 :nth-child(2){
+        padding: 0.7em;
+    }
+  
+    .botoes h2{
+      padding: 0;
+      font-size: 1.3em;
+    }
+    .botoes h2{
+     
+    }
+    .div-full{
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        align-items: baseline;
+      
+       
+    }
+    .div-full h2{
+     width: 100%;
+    }
+    .botoes2{
+        gap: 1.3em;
+    }
+    
+    .highlight-lista{
+     margin-bottom: 1em;
+    }
+    .section-lista{
+    
+        display: flex;
+ 
+     
+      
+    }
+    .formulario{
+        width: 90%;
+        margin: 0;
+    }
+    .formulario1{
+  display: flex;
+  gap: 0.5em;
+ 
+}
+ .formulario1 form{
+    display: flex;
+    flex-direction: column;
+ }
+.formulario h2,h3{
+    padding: 0;
+    margin: 0;
+}
+.formulario1 button{
+    width: 100%;
+    padding: 0.5em;
+    color: white;
+    background-color: var(--cor-primaria);
+}
+.formulario2 form{
+    display: flex;
+    width: 50%;
+    flex-direction: column;
+    gap: 0.5em;
+}
+.select{
+    padding:0.2em;
+    background-color:white;
+  border:1px solid var(--cor-primaria);
+  
+}
+.select-button button{
+    padding: 0.2em;
+    width: 49%;
+}
+.select-button{
+    display: flex;
+    justify-content: space-between;
+}
+.select-button :nth-child(2){
+   background-color: var(--cor-primaria);
+   color: white;
+}
+
+.nome-email{
+    display: flex;
+    gap: 0.5em;
+
+}
+::placeholder{
+    font-size:0.8em;
+}
+.nome-email input{
+        width: 90%;
+    
+       
+}
+.nome-email input:focus{
+   outline: none;
+ 
+   
+}
+address{
+    margin: 0;
+    padding: 0;
+}
+.nome-email input {
+  border: 2px solid transparent;
+
+}
+.nome-email input:invalid{
+    border-bottom-color: red;
+}
+textarea:focus{
+outline: none;
+
+}
+textarea{
+    margin: 0;
+    border: 2px solid transparent;
+
+}
+textarea:invalid{
+    border-bottom-color:red ;
+}
+textarea:valid{
+    border-bottom-color:rgb(13, 172, 13);
+}
+.nome-email input:valid{
+     border-bottom-color:rgb(13, 172, 13);
+}
+ 
+    .section-lista h3{
+        margin: 0;
+        padding: 0.5em;
+    }
+    .section-lista1 :nth-child(3) ul :nth-child(2){
+        border-bottom: 1px solid black;
+         border-top: 1px solid black;
+         padding-top:0.1em ;
+         padding-bottom: 0.1em;
+    }
+    
+     
+    .lista {
+       display: flex;
+       flex-direction: column;
+       justify-content: space-between;
+       
+    }
+    .section-lista2 .lista ul,ol{
+        padding: 1em;
+        margin: 0;
+    }
+    .section-lista2 div:nth-of-type(3){
+        display: flex;
+        gap: 1.3em;
+       justify-content:flex-start;
+    }
+   
+    .emoji{
+        list-style: "\1F431";
+    }
+    blockquote{
+        padding: 0;
+      margin: 0;
+    }
+    .errada{
+        text-decoration:underline wavy red;
+    }
+    .highlight{
+        border-left:0.1em solid var(--subtitle) ;
+      padding-left: 1em;
+    }
+   
+    .icon{
+        width: 1.5em;
+        height: 1.5em;
+      
+    }
+      h1,h2,h3,p{
+            width: 90%;
+        }
+    background-color: var(--cor-secundaria);
+    header{
+        ul{
+            list-style-position: outside;
+            list-style-type: none;
+        }
+        a:hover{
+            fill: color-mix(in srgb,rgb(91, 91, 189),white 10%)
+           
+
+        }
+       
+        fill: rgb(91, 91, 189);
+        background-color: var(--cor-primaria);
+    }
+    color: var(--text-color);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    letter-spacing: 0.1em;
+   a{
+    color: white;
+text-decoration: none;
+   }
+   
+   .main-title{
+    color: var(--main-title);
+   }
+   .subtitle{
+    color: var(--subtitle);
+
+   }
+   .redes-sociais ul > li  {
+    
+    fill: red;
+    
+   }
+  
+   .redes-sociais ul{
+     list-style-position: outside;
+            list-style-type: none;
+   }
+   .redes-sociais ul :nth-child(2){
+    fill: purple;
+   }
+   .redes-sociais ul :nth-child(3){
+    fill:rgb(76, 152, 177);
+   }
+   .redes-sociais ul :nth-child(4){
+    fill:blue;
+   }
+
+}
+main{
+    padding: 1em;
+}
+:root{
+    --cor-primaria:color-mix(in srgb,rgb(20, 20, 104),black 30%);
+    --cor-secundaria:color-mix(in srgb,darkblue,white 60%);
+    --main-title:color-mix(in srbg ,white,black 1%);
+    --subtitle:color-mix(in srgb,orange,black 10%);
+    --text-color:rgb(219, 204, 204);
+
+
+}

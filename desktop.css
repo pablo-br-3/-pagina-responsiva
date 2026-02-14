@@ -1,0 +1,122 @@
+:root{
+    --cor-primaria:color-mix(in srgb,rgb(0, 0, 15),white 10%);
+    --cor-secundaria:color-mix(in srgb,rgb(36, 41, 88),white 60%);
+    --main-title:color-mix(in srbg ,white,black 1%);
+    --subtitle:color-mix(in srgb,orange,black 10%);
+    --text-color:rgb(219, 204, 204);
+
+
+}
+@media screen and (min-width:1400px){
+body{
+    display:grid;
+ 
+  grid-template-rows: minmax(auto);
+  grid-template-areas: "header main"
+  "header main"
+  "header main"
+ 
+  
+  
+  ;
+}
+main{
+    margin-left: 7em;
+}
+header{
+  
+position:fixed;
+    grid-area: header;
+    background-color: var(--cor-primaria);
+    height: 100%;
+    img{
+        width: 5em;
+        height: 5em;
+    }
+    .menu-mobile input{
+        display: none;
+    }
+    .menu-mobile nav{
+        display: flex;
+        justify-content: flex-start;
+        width: 100%;
+      
+    }
+ .menu-mobile ul{
+margin: 0;
+display: flex;
+flex-direction: column;
+box-sizing: border-box;
+width: 100%;
+padding-left: 0.2em;
+padding-top: 0.5em;
+ }
+ .menu-mobile ul li{
+    width: 100%;
+   
+    border-bottom: 1px solid var(--cor-secundaria);
+ 
+    display: flex;
+    box-sizing: border-box;
+ }
+ .menu-mobile a:hover{
+    background-color: color-mix(in srgb,rgb(48, 48, 110),black 30%);
+ }
+ .menu-mobile ul li:hover{
+
+ }
+.menu-mobile a{
+    padding-top: 1em;
+   padding-bottom: 1em;
+    box-sizing: border-box;
+  
+   width: 100%;
+
+}
+}
+.cards-pagina{
+  width: 100%;
+}
+.row{
+  width: 100%;
+  display: flex;
+  gap: 0.2em;
+}
+.card img{
+  width: 100%;
+}
+.card{
+
+ background-color: var(--cor-primaria);
+ 
+}
+.card-conteudo h3,p{
+  margin: 0;
+  padding-top: 0.2em;
+ 
+}
+.cards-pagina > .card{
+  margin-top: 2em;
+}
+.select{
+    width: 60%;
+}
+.select-button{
+    padding: 0.2em;
+    width: 60%;
+
+}
+.redes-sociais ul{
+            padding: 0;
+          gap: 0.2em;
+            justify-content: flex-start;
+            display: flex;
+          }
+         
+          .redes-sociais a{
+          
+            display: flex;
+           gap: 0.2em;
+            align-items: center;
+          }
+}
